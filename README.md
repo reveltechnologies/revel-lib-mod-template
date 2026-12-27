@@ -24,6 +24,22 @@ A ready-to-use, pure Java 17 starter template for building a multi-version, cros
 
 The universal JAR is output to `build/libs/<mod_id>-<version>-common.jar`.
 
+## Testing in a Loader Client
+
+Launch Minecraft directly with the matching Revel Lib release JAR and your built mod JAR staged into `run/mods/`:
+
+```bash
+./gradlew runclient neoforge 1.21.1
+./gradlew runclient forge 1.20.1
+./gradlew runclient fabric 1.21.1
+```
+
+Argument order is flexible (`./gradlew runclient 1.21.1 neoforge` or `-Ploader=neoforge -Pmc=1.21.1`). To build only the universal JAR:
+
+```bash
+./gradlew buildCommon
+```
+
 ## Documentation
 
 - [Revel Lib Wiki](https://github.com/reveltechnologies/Revel-Lib/wiki)

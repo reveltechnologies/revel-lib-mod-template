@@ -63,3 +63,5 @@ tasks.named('processResources', ProcessResources).configure {
 tasks.named('jar', Jar).configure {
     archiveClassifier = 'common'
 }
+
+apply from: file('gradle/revel-runclient.gradle')
