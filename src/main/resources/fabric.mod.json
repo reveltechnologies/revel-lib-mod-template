@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": ["${mod_authors}"],
+  "license": "${mod_license}",
+  "depends": {
+    "revel_lib": ">=${revel_lib_version}"
+  }
+}

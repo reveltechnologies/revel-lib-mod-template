@@ -1,0 +1,6 @@
+{
+  "itemGroup.example_revel_mod.main": "Example Revel Mod",
+  "item.example_revel_mod.example_ingot": "Example Ingot",
+  "item.example_revel_mod.example_wrench": "Example Wrench",
+  "block.example_revel_mod.example_machine": "Example Machine"
+}
