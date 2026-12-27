@@ -40,6 +40,12 @@ Argument order is flexible (`./gradlew runclient 1.21.1 neoforge` or `-Ploader=n
 ./gradlew buildCommon
 ```
 
-## Documentation
+## Revel Lib Links
 
-- [Revel Lib Wiki](https://github.com/reveltechnologies/Revel-Lib/wiki)
+- **Repository:** [reveltechnologies/Revel-Lib](https://github.com/reveltechnologies/Revel-Lib)
+- **Wiki (Docs):** [Revel Lib Wiki](https://github.com/reveltechnologies/Revel-Lib/wiki)
+- **Packages:** [GitHub Packages](https://github.com/reveltechnologies/Revel-Lib/packages/3471382)
+- **Modrinth:** [modrinth.com/mod/revel-lib](https://modrinth.com/mod/revel-lib)
+- **CurseForge:** [curseforge.com/minecraft/mc-mods/revel-lib](https://www.curseforge.com/minecraft/mc-mods/revel-lib)
+- **Issues:** [GitHub Issues](https://github.com/reveltechnologies/Revel-Lib/issues)
+- **Discord:** [Join our Discord](https://discord.gg/WE4vFTRwcV)
